@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Property Image Placeholder</title>
+    <meta charset="UTF-8">
+    <style>
+        body { 
+            margin: 0; 
+            padding: 0; 
+            background: #f0f0f0; 
+            font-family: Arial, sans-serif; 
+            display: flex; 
+            justify-content: center; 
+            align-items: center; 
+            min-height: 100vh;
+        }
+        .placeholder { 
+            width: 400px; 
+            height: 300px; 
+            background: linear-gradient(135deg, #f0f0f0 0%, #e0e0e0 100%);
+            border: 2px solid #ccc; 
+            display: flex; 
+            flex-direction: column; 
+            justify-content: center; 
+            align-items: center; 
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        .placeholder h3 { 
+            margin: 0 0 10px 0; 
+            color: #666; 
+            font-size: 18px;
+        }
+        .placeholder p { 
+            margin: 0; 
+            color: #999; 
+            font-size: 14px;
+        }
+        .icon { 
+            font-size: 48px; 
+            margin-bottom: 20px; 
+            opacity: 0.7;
+        }
+        .placeholder:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+<body>
+    <div class="placeholder">
+        <div class="icon">🏠</div>
+        <h3>Property Image</h3>
+        <p>Not Available</p>
+    </div>
+</body>
+</html>
